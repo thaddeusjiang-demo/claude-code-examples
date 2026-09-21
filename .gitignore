@@ -1,0 +1,8 @@
+/node_modules/
+/.next/
+/out/
+*.tsbuildinfo
+/output/playwright/
+/.playwright-cli/
+.env*
+!.env.example
